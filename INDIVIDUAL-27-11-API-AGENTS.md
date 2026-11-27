@@ -2,7 +2,7 @@
 
 **Shaxsiy topshiriq.** Topshiruvchi: **Muslima** · Telegram: **@Mahamadjonova_muslima**
 **Muddat:** 27.11.2026, 21:00 · To'liq fayl + repo: 28.11, 18:00 (`INDIVIDUAL-28-11-AIOS-AaaS.md`)
-**Shaxsiy repo:** https://github.com/farrukhovnam/aios_aaas_mars.git
+**Shaxsiy repo:** https://github.com/farrukhovnam/aios_aaas_saas_mars.git
 
 ## 1. Tekshirilgan API manbalari
 

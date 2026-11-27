@@ -2,7 +2,7 @@
 
 **Shaxsiy topshiriq.** Topshiruvchi: **Muslima** · Telegram: **@Mahamadjonova_muslima**
 **Tayyorlangan:** 26.11.2026 · **To'liq topshirish:** 28.11, 18:00
-**Shaxsiy repo havolasi:** https://github.com/farrukhovnam/aios_aaas_mars.git · **27.11 uchun qisqa variant:** `INDIVIDUAL-27-11-API-AGENTS.md`
+**Shaxsiy repo havolasi:** https://github.com/farrukhovnam/aios_aaas_saas_mars.git · **27.11 uchun qisqa variant:** `INDIVIDUAL-27-11-API-AGENTS.md`
 **Ma'noda:** `MARS API` = asosiy SaaS backend; `Hermes` = agent gateway + dashboard + A2A/MCP; `AIOS` = ro'larga ajratilgan agent profillari.
 **Manba (faqat ma'lumot uchun, topshirilmaydi):** https://github.com/LMS-JAMOL/mirobid-hermes-docker
 
